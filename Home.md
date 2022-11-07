@@ -3,7 +3,7 @@ Welcome to the Don't-Forget-The-Milk wiki!
 # Team Agreements
 
 # Useful links
-* [Trello board](https://trello.com)
+* [Trello board](https://trello.com/b/bBuxjXGN/dont-forget-the-milk)
 * [github repo](https://github.com)
 * [Figma design](https://www.figma.com)
 * [Burn-down list notes]
