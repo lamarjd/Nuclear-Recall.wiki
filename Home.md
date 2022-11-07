@@ -20,18 +20,6 @@ Welcome to the Don't-Forget-The-Milk wiki!
 1. Install dependencies:
    * `npm install`
 
-1. Verify that all tests pass. If not, submit a fix or blame the last committer and have him fix it.
-
-# If for some reason `npm start` throws, follow this:
-
-This module is currently a private, local node package. In order to make it accessible to the `ux/` portion of the app, you need to link it like so:
-
-_NOTE: For those on Linxu/WSL you may need to run some commands as `sudo`_
-* `cd backend/`
-* `npm link`
-* `cd ../ux`
-* `npm link @js-binary-sim/js-binary-sim`
-
 # The Design/Development Cycle
 
 First off, this is an ever-evolving process. It's possible some of this may be out of date. If you notice that this is the case, please update it!
