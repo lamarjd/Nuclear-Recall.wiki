@@ -25,7 +25,7 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 First off, this is an ever-evolving process. It's possible some of this may be out of date. If you notice that this is the case, please update it!
 
-Work is always scoped out in Trello in the form of stories, which move along [The Main Board](https://trello.com) as they mature into deployments. This board comes with a few hard-and-fast rules designed to reduce insanity.
+Work is always scoped out in Trello in the form of stories, which move along [The Main Board](https://trello.com/b/bBuxjXGN/dont-forget-the-milk) as they mature into deployments. This board comes with a few hard-and-fast rules designed to reduce insanity.
 
 ## The Trello Board
 1. Feel free to create a story if you perceive a need for something. Stories always begin in the **Brainstorming** list. Once a story has a clear **Definition of Done**, feel free to move it to the **Backlog** list. It's probably a good idea to talk through your story with someone else.
