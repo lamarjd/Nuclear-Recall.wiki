@@ -4,10 +4,9 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 # Useful links
 * [Trello board](https://trello.com)
-* [alpha Ruby simulator](https://github.com/rickgorman/options-sim)
 * [github repo](https://github.com)
 * [Figma design](https://www.figma.com)
-* [Burn-down list from]
+* [Burn-down list notes]
 
 # Getting Started
 
