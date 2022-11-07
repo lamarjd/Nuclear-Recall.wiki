@@ -7,6 +7,7 @@ Welcome to the Don't-Forget-The-Milk wiki!
 * [github repo](https://github.com)
 * [Figma design](https://www.figma.com)
 * [Burn-down list notes]
+* [Scorecard](https://docs.google.com/spreadsheets/d/1ExUIXg8n7zo-EN45O3GYnfc4RF5JDQFbKIxcdv5KQSE/edit#gid=432232862)
 
 # Getting Started
 
