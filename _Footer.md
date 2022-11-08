@@ -1,13 +1,13 @@
 # Collaborators
 
-Richard Baine</br>
+## Richard Baine
 -email:
 
-Jake Lamar
+## Jake Lamar
 -email: jacob.lamar16@gmail.com
 
-Tan Nguyen
+## Tan Nguyen
 -email:
 
-Christopher Pannella
+## Christopher Pannella
 -email
