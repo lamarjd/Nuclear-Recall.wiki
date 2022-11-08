@@ -6,7 +6,7 @@ Welcome to the Don't-Forget-The-Milk wiki!
 * [Trello board](https://trello.com/b/bBuxjXGN/dont-forget-the-milk)
 * [github repo](https://github.com)
 * [Figma design](https://www.figma.com)
-* [Burn-down list notes]
+* [Burn-down list notes](https://docs.google.com/document/d/1yT5tGWx1Zom6dTdVCwyHrkhucAtR6a-cQk6xc8_5KiI/edit)
 * [Scorecard](https://docs.google.com/spreadsheets/d/1ExUIXg8n7zo-EN45O3GYnfc4RF5JDQFbKIxcdv5KQSE/edit#gid=432232862)
 
 # Getting Started
