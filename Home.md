@@ -1,6 +1,8 @@
 Welcome to the Don't-Forget-The-Milk wiki!
 
-# Team Agreements
+# DB SCHEMA
+![image](https://user-images.githubusercontent.com/98356168/200696897-46b6d077-ba83-48e2-91fd-45160665bf9e.png)
+
 
 # Useful links
 * [Trello board](https://trello.com/b/bBuxjXGN/dont-forget-the-milk)
