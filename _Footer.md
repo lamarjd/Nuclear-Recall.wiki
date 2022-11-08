@@ -1,7 +1,7 @@
 # Collaborators
 
 ## Richard Baine
--email:
+-email: richardbaine@gmail.com
 
 ## Jake Lamar
 -email: jacob.lamar16@gmail.com
