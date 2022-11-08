@@ -1,6 +1,6 @@
 # Collaborators
 
-Richard Baine
+Richard Baine</br>
 -email:
 
 Jake Lamar
