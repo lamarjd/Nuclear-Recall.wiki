@@ -53,8 +53,13 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 
 ## Tasks
+     (Read) /tasks
+     (Update ) /tasks/:id
+     (Create) /tasks
+     (Delete) /tasks/:id
 
-* As an authorized user I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  After creation, I can set a due date for the task with the Due Date not being required, but simply optional. The layout of the site will be easy for me, a person who struggles with technology, to navigate.  This will assist me in carrying out any projects or goals in my personal or business life. I can easily list out the tasks that I need to carry out and update or delete the tasks as needed.  After I mark the task as complete the task will disappear from my uncompleted task section and appear in a completed task section.    
+
+* As an authorized user, in `/tasks`,  I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  After creation, I can set a due date for the task with the Due Date not being required, but simply optional. The layout of the site will be easy for me, a person who struggles with technology, to navigate.  This will assist me in carrying out any projects or goals in my personal or business life. I can easily list out the tasks that I need to carry out.  In the `/tasks/:id` I can update or delete the tasks as needed.  After I mark the task as complete the task will disappear from my uncompleted task section and appear in a completed task section. This completed section can be viewed in `/tasks/complete`     
 
 ## Lists
 
