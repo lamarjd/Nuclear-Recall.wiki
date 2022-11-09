@@ -1,7 +1,7 @@
 Welcome to the Don't-Forget-The-Milk wiki!
 
 # DB SCHEMA
-![image](https://user-images.githubusercontent.com/98356168/200706864-a1e6c2e5-862a-4904-a117-9be5735b0180.png)
+![image](https://user-images.githubusercontent.com/98356168/200718369-05171bfd-655a-4c8a-a6ec-8ea2210cb67d.png)
 
 
 # Useful links
