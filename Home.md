@@ -54,28 +54,32 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 ## Tasks
 
-* Authorized users can create a task and the task will be loaded onto the screen.
-* After creation, the user can set a due date for the task (Due Date is not required, but optional).
-* User can update the task details, and delete the task at will.
+* As an authorized user I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  
+      * After creation, I can set a due date for the task with the Due Date not being required, but simply optional.  The layout of the site will be easy 
+      * for me, a person who struggles with technology, to navigate.  I can easily list out the tasks that I need to carry out and update or delete the 
+      * tasks as needed.  This will assist me in carrying out any projects or goals in my personal or business life.  After I mark the task as complete 
+      * the task will disappear from my uncompleted task section and appear in a completed task section.    
 
 ## Lists
 
-* Authorized users can create groups of tasks (called lists) at will (lists are optional for each task).
-* User can add an already created task to a list.
-* User can update the name of list and delete a list at will (the tasks in the list, and notes, will also be deleted).
+* As an authorized user I can create groups of tasks (called lists) at will (lists being optional for each task).  Similar to before this will be easy 
+     * for myself, a person who struggles with organization, to achieve.  In addition, despite this second layer of complexity myself, who is not 
+     * comfortable with computers, will feel at ease.  I can add an already created task to my new list. I will also be able to update the name of list 
+     * and delete a list at will (the tasks in the list, and notes, will also be deleted).
 
 ## Search
 
-* Authorized user can search all tasks and lists using certain letters, words, or combination of words, letters, or any characters. (Create)
-* Updating a search - The search parameters will persist after search is made, and the user can update the character input as needed to modify the search.
-* Delete - user can clear the search bar and reset any results
+* As an authorized user I can search all tasks and lists using certain letters, words, or combination of words, letters, or any characters such as 
+     * numbers.  The list of tasks will change based on the search results in an easy to read manner.  The search parameters, in the search bar, will 
+     * persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.  After I am done with the 
+     * search I can hit a reset button and all the original tasks will reappear onto the screen.  
 
 ## Notes
 
-* Authorized user can add a note to any task they have created.
-* User is able to edit (update) any notes on any task.
-* All notes will be visible to the user upon accessing task details (clicking on the task).
-* User is able to delete notes at will.
+* As the original author of my task I will be able to write notes about the task at will.  These notes will appear in an intuitive area of the screen 
+     * called the task details window.  I will be able to edit (update) any notes on any task that I have created.  The layout of the notes will be in 
+     * such a manner that myself, a person who struggles with organization and technology, will not feel overwhelmed.  I will be able to delete any note 
+     * that I have created.  
 
 
 
