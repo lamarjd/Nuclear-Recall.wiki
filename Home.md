@@ -81,15 +81,7 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 # Getting Started
 
-1. [Install ...packages]
-1. Install the github cli for mac ([Click here](https://github.com/cli/cli#installation) for instructions for other platforms.): 
-   * `brew install gh`
-1. Login to the github cli:
-   * `gh auth login`
-1. Download the repo:
-   * `gh repo clone ...` 
-1. Install dependencies:
-   * `npm install`
+1. Add onboard/setup notes
 
 # The Design/Development Cycle
 
