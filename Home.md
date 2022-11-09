@@ -53,34 +53,22 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 
 ## Tasks
-     (Read) /tasks
-     (Update ) /tasks/:id
-     (Create) /tasks
-     (Delete) /tasks/:id
-
-
+     
 * As an authorized user, in `/tasks`,  I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  After creation, I can set a due date for the task with the Due Date not being required, but simply optional. The layout of the site will be easy for me, a person who struggles with technology, to navigate.  This will assist me in carrying out any projects or goals in my personal or business life. I can easily list out the tasks that I need to carry out.  In the `/tasks/:id` I can update or delete the tasks as needed.  After I mark the task as complete the task will disappear from my uncompleted task section and appear in a completed task section. This completed section can be viewed in `/tasks/complete`     
 
 ## Lists
 
-* As an authorized user I can create groups of tasks (called lists) at will (lists being optional for each task).  Similar to before this will be easy 
-     for myself, a person who struggles with organization, to achieve.  In addition, despite this second layer of complexity myself, who is not 
-     comfortable with computers, will feel at ease.  I can add an already created task to my new list. I will also be able to update the name of list 
-     and delete a list at will (the tasks in the list, and notes, will also be deleted).
+* As an authorized user I can create groups of tasks (called lists) at will (lists being optional for each task) in `/lists`.  Similar to before this will be easy for myself, a person who struggles with organization, to achieve.  In addition, despite this second layer of complexity myself, who is not 
+comfortable with computers, will feel at ease.  I can add an already created task to my new list via `/lists/:id`. I will also be able to update the name of list and delete a list via the same endpoint the tasks in the list, and notes, will also be deleted).
 
 ## Search
 
 * As an authorized user I can search all tasks and lists using certain letters, words, or combination of words, letters, or any characters such as 
-     numbers.  The list of tasks will change based on the search results in an easy to read manner.  The search parameters, in the search bar, will 
-     persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.  After I am done with the 
-     search I can hit a reset button and all the original tasks will reappear onto the screen.  
+ numbers via `/search/params.`  The params in the endpoint depending on the search being carried out. The grouping of tasks will change based on the search results in an easy to read manner.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.  This will, naturally, change the params in the endpoint.  After I am done with the search I can hit a reset button and all the original tasks will reappear onto the screen.  
 
 ## Notes
 
-* As the original author of my task I will be able to write notes about the task at will.  These notes will appear in an intuitive area of the screen 
-     called the task details window.  I will be able to edit (update) any notes on any task that I have created.  The layout of the notes will be in 
-     such a manner that myself, a person who struggles with organization and technology, will not feel overwhelmed.  I will be able to delete any note 
-     that I have created.  
+* As the original author of my task I will be able to write notes about the task at will via the `/tasks/:id` url endpoint.  These notes will appear in an intuitive area of the screen called the task details window.  I will be able to edit (update) any notes on any task that I have created via `/tasks/:id/notes/:noteId`.  The layout of the notes will be in such a manner that myself, a person who struggles with organization and technology, will not feel overwhelmed.  I will be able to delete any note that I have created.  
 
 
 
