@@ -54,18 +54,18 @@ Welcome to the Don't-Forget-The-Milk wiki!
 
 ## Tasks
 
-* As an authorized user I can create a task and the task will be loaded onto the screen where I can view it with no major issues.  
-     * After creation, I can set a due date for the task with the Due Date not being required, but simply optional.  The layout of the site will be easy 
-     * for me, a person who struggles with technology, to navigate.  I can easily list out the tasks that I need to carry out and update or delete the 
-     * tasks as needed.  This will assist me in carrying out any projects or goals in my personal or business life.  After I mark the task as complete 
-     * the task will disappear from my uncompleted task section and appear in a completed task section.    
+* As an authorized user I can create a task and the task will be loaded onto the screen where I can view it with no major issues.
+     * After creation, I can set a due date for the task with the Due Date not being required, but simply optional.
+     * The layout of the site will be easy for me, a person who struggles with technology, to navigate.  This will assist me in carrying out any projects or goals in my personal or business life. 
+     * I can easily list out the tasks that I need to carry out and update or delete the tasks as needed.  After I mark the task as complete 
+     the task will disappear from my uncompleted task section and appear in a completed task section.    
 
 ## Lists
 
 * As an authorized user I can create groups of tasks (called lists) at will (lists being optional for each task).  Similar to before this will be easy 
-     * for myself, a person who struggles with organization, to achieve.  In addition, despite this second layer of complexity myself, who is not 
-     * comfortable with computers, will feel at ease.  I can add an already created task to my new list. I will also be able to update the name of list 
-     * and delete a list at will (the tasks in the list, and notes, will also be deleted).
+     for myself, a person who struggles with organization, to achieve.  In addition, despite this second layer of complexity myself, who is not 
+     comfortable with computers, will feel at ease.  I can add an already created task to my new list. I will also be able to update the name of list 
+     and delete a list at will (the tasks in the list, and notes, will also be deleted).
 
 ## Search
 
