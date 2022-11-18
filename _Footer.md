@@ -1,7 +1,7 @@
 # Collaborators
 
 ## Richard Baine
--- Email: richardbaine@gmail.com
+-email: richardbaine@gmail.com
 
 -- LinkedIn https://www.linkedin.com/in/richard-baine-87184b29/
 
@@ -17,5 +17,9 @@
 
 ## Christopher Pannella
 Email: cpannella3@gmail.com
+
+
 Github: https://github.com/cpannella
+
+
 LinkedIn: https://www.linkedin.com/in/chrisotpher-pannella-ab0852242/
