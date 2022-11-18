@@ -1,7 +1,7 @@
 # Collaborators
 
 ## Richard Baine
--email: richardbaine@gmail.com
+-- Email: richardbaine@gmail.com
 
 -- LinkedIn https://www.linkedin.com/in/richard-baine-87184b29/
 
