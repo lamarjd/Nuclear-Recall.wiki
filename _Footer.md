@@ -15,9 +15,9 @@
 -LinkedIn: https://www.linkedin.com/in/jacob-lamar-73449040/
 
 ## Tan Nguyen
--email: Taan3311@gmail.com
+Email: Taan3311@gmail.com
 
--Github:https://github.com/Tan0699
+Github:https://github.com/Tan0699
 
 ## Christopher Pannella
 Email: cpannella3@gmail.com
