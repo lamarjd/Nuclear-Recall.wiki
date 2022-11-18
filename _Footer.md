@@ -2,6 +2,8 @@
 
 ## Richard Baine
 -email: richardbaine@gmail.com
+-- LinkedIn https://www.linkedin.com/in/richard-baine-87184b29/
+-- GitHub https://github.com/Richard-M-Baine
 
 ## Jake Lamar
 -email: jacob.lamar16@gmail.com
