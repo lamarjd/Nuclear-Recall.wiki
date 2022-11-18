@@ -10,4 +10,6 @@
 -email: Taan3311@gmail.com
 
 ## Christopher Pannella
--email: cpannella3@gmail.com
+Email: cpannella3@gmail.com
+Github: https://github.com/cpannella
+LinkedIn: https://www.linkedin.com/in/chrisotpher-pannella-ab0852242/
