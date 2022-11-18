@@ -64,8 +64,7 @@ comfortable with computers, will feel at ease.  I can add an already created tas
 
 ## Search
 
-* As an authorized user I can search all tasks and lists using certain letters, words, or combination of words, letters, or any characters such as 
- numbers via `/search/params.`  The params in the endpoint depending on the search being carried out. The grouping of tasks will change based on the search results in an easy to read manner.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search.  This will, naturally, change the params in the endpoint.  After I am done with the search I can hit a reset button and all the original tasks will reappear onto the screen.  
+* As an authorized user I can search all tasks using certain letters, words, or combination of words, letters, or any character. The grouping of tasks will change based on the search results in an easy to read manner.  The search arguments, in the search bar, will persist after the search is made, and I can update the character input as needed to modify, or fine tune the search. After I am done with the search I can hit a reset button and all the original tasks will reappear onto the screen.  
 
 ## Notes
 
