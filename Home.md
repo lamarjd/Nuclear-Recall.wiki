@@ -69,7 +69,7 @@ comfortable with computers, will feel at ease.  I can add an already created tas
 
 ## Notes
 
-* As the original author of my task I will be able to write notes about the task at will via the `/tasks/:id` url endpoint.  These notes will appear in an intuitive area of the screen called the task details window.  I will be able to edit (update) any notes on any task that I have created via `/tasks/:id/notes/:noteId`.  The layout of the notes will be in such a manner that myself, a person who struggles with organization and technology, will not feel overwhelmed.  I will be able to delete any note that I have created.  
+* As the original author of my task I will be able to write notes about the task at will via the `/tasks/:id` url endpoint.  These notes will appear in an intuitive area of the screen called the task details window. The layout of the notes will be in such a manner that myself, a person who struggles with organization and technology, will not feel overwhelmed.  I will be able to delete any note that I have created.  
 
 
 
