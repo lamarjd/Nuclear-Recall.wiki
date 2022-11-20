@@ -10,7 +10,7 @@
 ## Jake Lamar
 -email: jacob.lamar16@gmail.com
 
-- Github: https://github.com/lamarjd
+-Github: https://github.com/lamarjd
 
 -LinkedIn: https://www.linkedin.com/in/jacob-lamar-73449040/
 
