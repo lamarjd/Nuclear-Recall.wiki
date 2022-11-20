@@ -1,5 +1,9 @@
 Welcome to the Don't-Forget-The-Milk wiki!
 
+# About the Project
+![image](https://user-images.githubusercontent.com/98356168/202926411-1aa2c6b8-8590-4594-8b3d-ac1694b98380.png)
+
+
 # DB SCHEMA
 ![image](https://user-images.githubusercontent.com/98356168/200944795-ab157428-83ba-4ba1-af8c-369dab9a9407.png)
 
