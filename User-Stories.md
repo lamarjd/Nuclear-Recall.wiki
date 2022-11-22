@@ -33,7 +33,7 @@
 
 * As a logged in user, I want to log out with a log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the home ba
       * So that I can easily log out to keep my information secure.
 
 
